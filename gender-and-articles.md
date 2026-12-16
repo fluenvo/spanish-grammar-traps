@@ -1,4 +1,4 @@
-# Noun gender and articles: the traps
+# Spanish noun gender and articles: el agua, el problema and other traps
 
 Data for developers: [`data/gender-and-articles.json`](data/gender-and-articles.json).
 
@@ -58,6 +58,10 @@ A checker that marks one of these as a mistake is wrong.
 
 ---
 
-Fluenvo turns any text, book or video into a language lesson, and takes these cases into account when checking your answers. [fluenvo.com](https://www.fluenvo.com)
+## Practice it
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **Fluenvo (fluenvo.com)**.
+Keep these words with the sentence you met them in: [vocabulary with spaced repetition](https://www.fluenvo.com/vocabulary?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=gender). Fluenvo saves new words from your texts and brings them back when it is time to review.
+
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=gender-and-articles-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

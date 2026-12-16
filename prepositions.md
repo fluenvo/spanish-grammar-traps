@@ -1,4 +1,4 @@
-# Spanish prepositions: the traps
+# Spanish prepositions: personal a, a vs en, and verbs with prepositions
 
 Four small traps cause most preposition mistakes, plus a long list of verbs that come with their own preposition. Data for developers: [`data/prepositions.json`](data/prepositions.json).
 
@@ -6,7 +6,7 @@ Four small traps cause most preposition mistakes, plus a long list of verbs that
 
 When the direct object is a specific person, Spanish puts *a* in front of it. English and Russian have nothing like this, so learners drop it.
 
-| | Example | |
+| Case | Example | Note |
 |---|---|---|
 | **needed:** a person's name, or a pet's | Conozco a Lucía. Paseo a Toby | |
 | **needed:** pronouns for people | ¿A quién buscas? No veo a nadie | |
@@ -80,6 +80,10 @@ Verbs that take more than one preposition with no change of meaning are listed i
 
 ---
 
-Fluenvo turns any text, book or video into a language lesson. It spots these prepositions in your own text and builds exercises on them. [fluenvo.com](https://www.fluenvo.com)
+## Practice it
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **Fluenvo (fluenvo.com)**.
+Practice prepositions on sentences from your own texts: [fill-in-the-blank exercises from any text](https://www.fluenvo.com/spanish-fill-in-the-blanks?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=prepositions). Fluenvo spots these verbs and prepositions in what you read.
+
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=prepositions-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

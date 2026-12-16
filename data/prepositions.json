@@ -2,47 +2,56 @@
   "source": "Fluenvo (https://www.fluenvo.com)",
   "license": "CC BY 4.0",
   "credit": "Fluenvo (fluenvo.com)",
-  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "checked_against": "RAE (NGLE, DLE, DPD) where it covers the case; levels: Instituto Cervantes PCIC",
   "topic": "prepositions",
   "sections": [
     {
       "section": "1. Personal a",
       "rows": [
         {
-          "note": "",
-          "example": "Conozco a Lucía. Paseo a Toby"
+          "case": "needed: a person's name, or a pet's",
+          "example": "Conozco a Lucía. Paseo a Toby",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "¿A quién buscas? No veo a nadie"
+          "case": "needed: pronouns for people",
+          "example": "¿A quién buscas? No veo a nadie",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "Llamé a mi abuela"
+          "case": "needed: a specific person you have in mind",
+          "example": "Llamé a mi abuela",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "Felicitaron a la escuela"
+          "case": "needed: an institution meaning its people",
+          "example": "Felicitaron a la escuela",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "Busco mis gafas"
+          "case": "no a: things",
+          "example": "Busco mis gafas",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "Busco un profesor que hable ruso"
+          "case": "no a: any person of a kind, not a specific one",
+          "example": "Busco un profesor que hable ruso",
+          "note": ""
         },
         {
-          "note": "",
-          "example": "Hay dos personas en la sala"
+          "case": "no a: existential haber",
+          "example": "Hay dos personas en la sala",
+          "note": ""
         },
         {
-          "note": "depends on how close you feel",
-          "example": "Lleva (al) perro al veterinario"
+          "case": "both correct: ordinary animals",
+          "example": "Lleva (al) perro al veterinario",
+          "note": "depends on how close you feel"
         },
         {
-          "note": "",
-          "example": "Escucha (a) tu intuición"
+          "case": "both correct: personified things",
+          "example": "Escucha (a) tu intuición",
+          "note": ""
         }
       ]
     },

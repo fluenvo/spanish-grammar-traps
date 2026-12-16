@@ -1,4 +1,4 @@
-# Por vs para
+# Por vs para: when to use each (with examples)
 
 English "for" covers both, Russian «для» and «за» map to them only partly, so learners often pick at random. One idea explains most cases:
 
@@ -63,6 +63,10 @@ Fixed verbs and phrases allow only one option: *optar por*, *luchar por*, *por f
 
 ---
 
-Fluenvo turns any text, book or video into a language lesson. When your text uses por or para, Fluenvo builds the exercise on that sentence and explains which of these uses it is. [fluenvo.com](https://www.fluenvo.com)
+## Practice it
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **Fluenvo (fluenvo.com)**.
+Practice por and para on sentences from your own texts: [fill-in-the-blank exercises from any text](https://www.fluenvo.com/spanish-fill-in-the-blanks?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=por-para). Fluenvo explains which of these uses each sentence is.
+
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=por-para-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

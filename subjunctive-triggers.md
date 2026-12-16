@@ -1,4 +1,4 @@
-# Subjunctive triggers
+# Spanish subjunctive triggers: when to use the subjunctive
 
 Words and phrases after which Spanish uses the subjunctive. The core list works in every Spanish-speaking country; the extended list adds bookish, colloquial and less frequent ones.
 
@@ -19,12 +19,17 @@ Data for developers: [`data/subjunctive-triggers.json`](data/subjunctive-trigger
 - **aunque** changes meaning. *Aunque llueve, salgo* = it is raining, I'm going out anyway. *Aunque llueva, salgo* = even if it rains.
 - **creer que / pensar que** take the indicative when positive: *Creo que tiene razón*. Negated, they take the subjunctive: *No creo que tenga razón*.
 - **siempre que** means "provided that" with the subjunctive and "every time" with the indicative.
+- **sentir que** takes the subjunctive when it means "be sorry that" (*Siento que no puedas venir*) and the indicative when it means "sense, feel" (*Siento que algo va mal*).
 - **como si** always takes the imperfect or pluperfect subjunctive: *Habla como si fuera el jefe*.
 
 **Typical mistakes:** *Quiero que vienes* → *Quiero que vengas*. *Cuando tendré tiempo* → *Cuando tenga tiempo*.
 
 ---
 
-Fluenvo turns any text, book or video into a language lesson. It finds these triggers in your own text and checks your mood choice. [fluenvo.com](https://www.fluenvo.com)
+## Practice it
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **Fluenvo (fluenvo.com)**.
+Practice the subjunctive on your own texts: [subjunctive exercises that follow your mistakes](https://www.fluenvo.com/spanish-subjunctive-exercises?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=subjunctive). Fluenvo finds these triggers in what you read and checks your mood choice.
+
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=subjunctive-triggers-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

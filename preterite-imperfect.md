@@ -1,4 +1,4 @@
-# Preterite vs imperfect: verbs that change meaning
+# Preterite vs imperfect: Spanish verbs that change meaning
 
 For most verbs the difference is aspect: the imperfect describes the background or a habit, the preterite an event. For these verbs the preterite gives a noticeably different translation.
 
@@ -12,7 +12,7 @@ Data for developers: [`data/preterite-imperfect.json`](data/preterite-imperfect.
 | poder | podía = was able to | pudo = managed to; no pudo = tried and failed |
 | tener | tenía = had | tuvo = got, received; it happened that |
 | haber | había = there was | hubo = there was (an event took place) |
-| deber | debía = was supposed to | debió = must have |
+| deber | debía = was supposed to, should | debió = should have; must have (probability, also debió de) |
 
 Extended:
 
@@ -26,6 +26,10 @@ Extended:
 
 ---
 
-Fluenvo turns any text, book or video into a language lesson. When your text uses one of these verbs, Fluenvo explains what the tense changes in that sentence. [fluenvo.com](https://www.fluenvo.com)
+## Practice it
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit **Fluenvo (fluenvo.com)**.
+Practice past tenses on stories and articles you choose: [lessons from your own material](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=preterite-imperfect). When your text uses one of these verbs, Fluenvo explains what the tense changes in that sentence.
+
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=preterite-imperfect-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

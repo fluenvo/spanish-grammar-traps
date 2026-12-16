@@ -2,7 +2,7 @@
   "source": "Fluenvo (https://www.fluenvo.com)",
   "license": "CC BY 4.0",
   "credit": "Fluenvo (fluenvo.com)",
-  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "checked_against": "RAE (NGLE, DLE, DPD) where it covers the case; levels: Instituto Cervantes PCIC",
   "topic": "ser-estar",
   "sections": [
     {
@@ -45,8 +45,8 @@
         },
         {
           "adjective": "verde",
-          "with_ser": "dirty-minded / inexperienced",
-          "with_estar": "unripe"
+          "with_ser": "dirty, smutty (un chiste verde)",
+          "with_estar": "unripe; inexperienced, not ready yet"
         },
         {
           "adjective": "molesto",
@@ -306,7 +306,7 @@
           "level": "C2",
           "verb": "ser",
           "use": "ser = to exist (literary)",
-          "example": "Pienso, luego soy"
+          "example": "Ser o no ser"
         },
         {
           "level": "C2",

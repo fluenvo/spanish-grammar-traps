@@ -1,8 +1,8 @@
-# Ser vs estar
+# Ser vs estar: when to use each (chart and examples)
 
 Both verbs translate as "to be". Most learners get the basic rule early and still make mistakes for years, because the hard cases are not covered by "permanent vs temporary". This page lists those cases.
 
-Every entry is checked against the Real Academia Española (NGLE, DLE, DPD) and the levels follow the Instituto Cervantes curriculum (PCIC §12.1). Section numbers are given so you can check them yourself. Example sentences are our own.
+Entries are checked against the Real Academia Española (NGLE, DLE, DPD) wherever it covers the case, and the levels follow the Instituto Cervantes curriculum (PCIC §12.1). Section numbers are given so you can check them yourself. Example sentences are our own.
 
 Data for developers: [`data/ser-estar.json`](data/ser-estar.json).
 
@@ -19,7 +19,7 @@ Same adjective, two different meanings. Using the wrong verb doesn't sound "less
 | malo | bad, poor quality | gone off (food) / unwell (person) |
 | grave | serious (by nature) | seriously ill |
 | atento | polite, considerate | paying attention |
-| verde | dirty-minded / inexperienced | unripe |
+| verde | dirty, smutty (un chiste verde) | unripe; inexperienced, not ready yet |
 | molesto | annoying | annoyed |
 | interesado | self-serving | interested |
 | nuevo | new | like new, in good condition |
@@ -99,7 +99,7 @@ A checker or a teacher that marks these as errors is wrong. Fluenvo never builds
 | B2 | both | adjectives that change meaning (section 1) | ser listo / estar listo |
 | C1 | ser | general statements | Viajar es aprender |
 | C1 | estar | estar para / estar por | El tren está para salir |
-| C2 | ser | ser = to exist (literary) | Pienso, luego soy |
+| C2 | ser | ser = to exist (literary) | Ser o no ser |
 | C2 | ser | emphatic sentence with a relative | Lo que necesitas es descansar |
 | C2 | estar | estar + character adjective for one moment | Hoy estás muy hablador |
 
@@ -117,8 +117,10 @@ Levels: PCIC §12.1. One choice is ours, not the curriculum's: "result of a chan
 
 ---
 
-## How Fluenvo uses this
+## Practice it
 
-Fluenvo turns any text, book or video into a language lesson. When your text has one of these adjectives or uses, Fluenvo builds exercises on exactly that sentence and explains the choice at your level. It never marks the "both correct" cases from section 3 as mistakes. Try it with your own text at [fluenvo.com](https://www.fluenvo.com).
+Practice ser and estar on sentences from your own texts: [fill-in-the-blank exercises from any text](https://www.fluenvo.com/spanish-fill-in-the-blanks?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=ser-estar). Fluenvo finds these adjectives and uses in what you read and never marks the "both correct" cases from section 3 as mistakes.
 
-License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can use and adapt this data, including commercially, if you credit **Fluenvo (fluenvo.com)**.
+[Fluenvo](https://www.fluenvo.com/?utm_source=github&utm_medium=referral&utm_campaign=grammar-traps&utm_content=ser-estar-footer) turns any text, book or video into a language lesson, for learners and tutors. More topics: [Spanish grammar traps](README.md).
+
+License: [CC BY 4.0](LICENSE), credit **Fluenvo (fluenvo.com)**.

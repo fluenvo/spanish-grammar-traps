@@ -2,11 +2,11 @@
   "source": "Fluenvo (https://www.fluenvo.com)",
   "license": "CC BY 4.0",
   "credit": "Fluenvo (fluenvo.com)",
-  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "checked_against": "RAE (NGLE, DLE, DPD) where it covers the case; levels: Instituto Cervantes PCIC",
   "topic": "preterite-imperfect",
   "sections": [
     {
-      "section": "Preterite vs imperfect: verbs that change meaning",
+      "section": "Preterite vs imperfect: Spanish verbs that change meaning",
       "rows": [
         {
           "verb": "saber",
@@ -40,13 +40,13 @@
         },
         {
           "verb": "deber",
-          "imperfect": "debía = was supposed to",
-          "preterite": "debió = must have"
+          "imperfect": "debía = was supposed to, should",
+          "preterite": "debió = should have; must have (probability, also debió de)"
         }
       ]
     },
     {
-      "section": "Preterite vs imperfect: verbs that change meaning",
+      "section": "Preterite vs imperfect: Spanish verbs that change meaning",
       "rows": [
         {
           "verb": "pensar",
