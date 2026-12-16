@@ -1,0 +1,149 @@
+{
+  "source": "Fluenvo (https://www.fluenvo.com)",
+  "license": "CC BY 4.0",
+  "credit": "Fluenvo (fluenvo.com)",
+  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "topic": "por-para",
+  "sections": [
+    {
+      "section": "1. What por does",
+      "rows": [
+        {
+          "use": "route, path",
+          "example_(ours)": "Caminamos por la playa",
+          "meaning": "we walked along the beach"
+        },
+        {
+          "use": "approximate place",
+          "example_(ours)": "Mi hotel está por el centro",
+          "meaning": "somewhere around the centre"
+        },
+        {
+          "use": "approximate time",
+          "example_(ours)": "Volveremos por abril",
+          "meaning": "around April"
+        },
+        {
+          "use": "duration",
+          "example_(ours)": "Me quedé allí por dos semanas",
+          "meaning": "for two weeks"
+        },
+        {
+          "use": "agent of a passive",
+          "example_(ours)": "El libro fue escrito por una periodista",
+          "meaning": "by a journalist"
+        },
+        {
+          "use": "cause",
+          "example_(ours)": "Llegué tarde por la lluvia",
+          "meaning": "because of the rain"
+        },
+        {
+          "use": "for the sake of",
+          "example_(ours)": "Lo hago por mis hijos",
+          "meaning": "for my kids' sake"
+        },
+        {
+          "use": "means, channel",
+          "example_(ours)": "Te lo mando por correo",
+          "meaning": "by email"
+        },
+        {
+          "use": "price, exchange",
+          "example_(ours)": "Lo compré por diez euros",
+          "meaning": "for ten euros"
+        },
+        {
+          "use": "instead of",
+          "example_(ours)": "Hoy trabajo yo por ti",
+          "meaning": "in your place"
+        },
+        {
+          "use": "evidence",
+          "example_(ours)": "Por su voz, estaba cansada",
+          "meaning": "judging by her voice"
+        },
+        {
+          "use": "rate, distribution",
+          "example_(ours)": "Tres veces por semana",
+          "meaning": "per week"
+        },
+        {
+          "use": "taken for",
+          "example_(ours)": "Me tomaron por turista",
+          "meaning": "they took me for a tourist"
+        }
+      ]
+    },
+    {
+      "section": "2. What para does",
+      "rows": [
+        {
+          "use": "direction",
+          "example_(ours)": "Salgo para el aeropuerto",
+          "meaning": "I'm heading to the airport"
+        },
+        {
+          "use": "deadline",
+          "example_(ours)": "Lo necesito para el lunes",
+          "meaning": "by Monday"
+        },
+        {
+          "use": "purpose",
+          "example_(ours)": "Estudio para aprobar",
+          "meaning": "in order to pass"
+        },
+        {
+          "use": "intended use",
+          "example_(ours)": "Un jarabe para la tos",
+          "meaning": "a cough syrup"
+        },
+        {
+          "use": "preparing for",
+          "example_(ours)": "Entreno para la maratón",
+          "meaning": "for the marathon"
+        },
+        {
+          "use": "recipient",
+          "example_(ours)": "Estas flores son para ti",
+          "meaning": "for you"
+        },
+        {
+          "use": "to be fair / honest",
+          "example_(ours)": "Para ser sincero, no me gustó",
+          "meaning": "to be honest"
+        },
+        {
+          "use": "point of view",
+          "example_(ours)": "Para mí, es demasiado caro",
+          "meaning": "in my opinion"
+        },
+        {
+          "use": "considering",
+          "example_(ours)": "Habla muy bien para su edad",
+          "meaning": "for his age"
+        }
+      ]
+    },
+    {
+      "section": "3. Where the choice changes the meaning",
+      "rows": [
+        {
+          "pair": "por mí / para mí",
+          "por": "because of me, for my sake; \"fine by me\"",
+          "para": "I'm the recipient; \"in my opinion\""
+        },
+        {
+          "pair": "trabajar por / para alguien",
+          "por": "instead of them, or in their favour",
+          "para": "employed by them"
+        },
+        {
+          "pair": "por dinero / para ganar dinero",
+          "por": "money is the motive",
+          "para": "money is the stated goal"
+        }
+      ]
+    }
+  ]
+}

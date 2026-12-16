@@ -1,0 +1,343 @@
+{
+  "source": "Fluenvo (https://www.fluenvo.com)",
+  "license": "CC BY 4.0",
+  "credit": "Fluenvo (fluenvo.com)",
+  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "topic": "ser-estar",
+  "sections": [
+    {
+      "section": "1. Adjectives that change meaning",
+      "rows": [
+        {
+          "adjective": "listo",
+          "with_ser": "clever",
+          "with_estar": "ready"
+        },
+        {
+          "adjective": "rico",
+          "with_ser": "rich",
+          "with_estar": "tasty"
+        },
+        {
+          "adjective": "vivo",
+          "with_ser": "lively, sharp",
+          "with_estar": "alive (not dead)"
+        },
+        {
+          "adjective": "maduro",
+          "with_ser": "mature (personality)",
+          "with_estar": "ripe"
+        },
+        {
+          "adjective": "malo",
+          "with_ser": "bad, poor quality",
+          "with_estar": "gone off (food) / unwell (person)"
+        },
+        {
+          "adjective": "grave",
+          "with_ser": "serious (by nature)",
+          "with_estar": "seriously ill"
+        },
+        {
+          "adjective": "atento",
+          "with_ser": "polite, considerate",
+          "with_estar": "paying attention"
+        },
+        {
+          "adjective": "verde",
+          "with_ser": "dirty-minded / inexperienced",
+          "with_estar": "unripe"
+        },
+        {
+          "adjective": "molesto",
+          "with_ser": "annoying",
+          "with_estar": "annoyed"
+        },
+        {
+          "adjective": "interesado",
+          "with_ser": "self-serving",
+          "with_estar": "interested"
+        },
+        {
+          "adjective": "nuevo",
+          "with_ser": "new",
+          "with_estar": "like new, in good condition"
+        },
+        {
+          "adjective": "cansado",
+          "with_ser": "tiring",
+          "with_estar": "tired"
+        },
+        {
+          "adjective": "limpio",
+          "with_ser": "clean by habit",
+          "with_estar": "clean (right now)"
+        },
+        {
+          "adjective": "seguro",
+          "with_ser": "safe, reliable",
+          "with_estar": "sure, certain"
+        },
+        {
+          "adjective": "libre",
+          "with_ser": "free (not restricted)",
+          "with_estar": "free (not busy right now)"
+        },
+        {
+          "adjective": "loco",
+          "with_ser": "crazy (by nature)",
+          "with_estar": "gone mad / crazy about something"
+        },
+        {
+          "adjective": "discreto",
+          "with_ser": "discreet, sensible",
+          "with_estar": "unremarkable, so-so"
+        },
+        {
+          "adjective": "fresco",
+          "with_ser": "cheeky",
+          "with_estar": "fresh"
+        },
+        {
+          "adjective": "sano",
+          "with_ser": "healthy (as a quality)",
+          "with_estar": "in good health"
+        },
+        {
+          "adjective": "borracho",
+          "with_ser": "a drunkard",
+          "with_estar": "drunk"
+        },
+        {
+          "adjective": "decidido",
+          "with_ser": "determined (personality)",
+          "with_estar": "has made up their mind (estar decidido a + infinitive)"
+        }
+      ]
+    },
+    {
+      "section": "2. Adjective with ser, participle with estar",
+      "rows": [
+        {
+          "word": "aburrido",
+          "with_ser": "boring",
+          "with_estar": "bored",
+          "from": "aburrirse"
+        },
+        {
+          "word": "despierto",
+          "with_ser": "sharp, quick-witted",
+          "with_estar": "awake",
+          "from": "despertarse"
+        },
+        {
+          "word": "callado",
+          "with_ser": "quiet (personality)",
+          "with_estar": "has gone quiet",
+          "from": "callarse"
+        },
+        {
+          "word": "abierto",
+          "with_ser": "open-minded",
+          "with_estar": "open (right now)",
+          "from": "abrir"
+        },
+        {
+          "word": "cerrado",
+          "with_ser": "reserved, closed-off",
+          "with_estar": "closed (right now)",
+          "from": "cerrar"
+        }
+      ]
+    },
+    {
+      "section": "3. Both are correct: don't \"fix\" these",
+      "rows": [
+        {
+          "words": "nervioso, tranquilo, alegre",
+          "what_changes": "general character (ser) vs right now (estar)"
+        },
+        {
+          "words": "joven",
+          "what_changes": "same meaning, NGLE puts it on the level of es alto / está alto"
+        },
+        {
+          "words": "pesado, delicado",
+          "what_changes": "one meaning, read as general or as a moment"
+        },
+        {
+          "words": "claro",
+          "what_changes": "es claro que and está claro que are both standard"
+        },
+        {
+          "words": "orgulloso",
+          "what_changes": "one meaning in the DLE"
+        },
+        {
+          "words": "colours, size, weight",
+          "what_changes": "estar suggests a change: Mi perro es gordo / Mi perro está gordo"
+        }
+      ]
+    },
+    {
+      "section": "4. All uses by level",
+      "rows": [
+        {
+          "level": "A1",
+          "verb": "ser",
+          "use": "identity, name",
+          "example": "Soy Marta"
+        },
+        {
+          "level": "A1",
+          "verb": "ser",
+          "use": "origin, profession",
+          "example": "Es de Chile. Es médico"
+        },
+        {
+          "level": "A1",
+          "verb": "ser",
+          "use": "day, clock time",
+          "example": "Es martes. Son las dos"
+        },
+        {
+          "level": "A1",
+          "verb": "estar",
+          "use": "where a person or thing is",
+          "example": "Las llaves están en la mesa"
+        },
+        {
+          "level": "A1",
+          "verb": "estar",
+          "use": "estar + bien / mal",
+          "example": "Estamos bien"
+        },
+        {
+          "level": "A2",
+          "verb": "ser",
+          "use": "possession, quantity",
+          "example": "Es de mi hermana. Somos cuatro"
+        },
+        {
+          "level": "A2",
+          "verb": "ser",
+          "use": "ser + por (cause) / para (purpose)",
+          "example": "Es por el tráfico. Es para ti"
+        },
+        {
+          "level": "A2",
+          "verb": "ser",
+          "use": "adjectives that only take ser",
+          "example": "Mi jefe es honesto"
+        },
+        {
+          "level": "A2",
+          "verb": "estar",
+          "use": "dates and seasons with a / en",
+          "example": "Estamos a jueves. Estamos en invierno"
+        },
+        {
+          "level": "A2",
+          "verb": "estar",
+          "use": "estar + gerund",
+          "example": "Estoy leyendo"
+        },
+        {
+          "level": "B1",
+          "verb": "ser",
+          "use": "impersonal ser",
+          "example": "Es tarde. Es una pena que no vengas"
+        },
+        {
+          "level": "B1",
+          "verb": "estar",
+          "use": "estar de + temporary job",
+          "example": "Este verano está de camarero"
+        },
+        {
+          "level": "B1",
+          "verb": "estar",
+          "use": "estar a + changing price",
+          "example": "Los tomates están a dos euros"
+        },
+        {
+          "level": "B1",
+          "verb": "estar",
+          "use": "replacing the adjective with lo",
+          "example": "¿Estás lista? Sí, lo estoy"
+        },
+        {
+          "level": "B1",
+          "verb": "estar",
+          "use": "result of a change",
+          "example": "La puerta está pintada"
+        },
+        {
+          "level": "B2",
+          "verb": "both",
+          "use": "where an EVENT happens (ser) vs where a thing is (estar)",
+          "example": "La fiesta es en mi casa / Mi casa está cerca"
+        },
+        {
+          "level": "B2",
+          "verb": "both",
+          "use": "general quality (ser) vs current state (estar)",
+          "example": "Es delgado / Está delgado"
+        },
+        {
+          "level": "B2",
+          "verb": "both",
+          "use": "adjectives that change meaning (section 1)",
+          "example": "ser listo / estar listo"
+        },
+        {
+          "level": "C1",
+          "verb": "ser",
+          "use": "general statements",
+          "example": "Viajar es aprender"
+        },
+        {
+          "level": "C1",
+          "verb": "estar",
+          "use": "estar para / estar por",
+          "example": "El tren está para salir"
+        },
+        {
+          "level": "C2",
+          "verb": "ser",
+          "use": "ser = to exist (literary)",
+          "example": "Pienso, luego soy"
+        },
+        {
+          "level": "C2",
+          "verb": "ser",
+          "use": "emphatic sentence with a relative",
+          "example": "Lo que necesitas es descansar"
+        },
+        {
+          "level": "C2",
+          "verb": "estar",
+          "use": "estar + character adjective for one moment",
+          "example": "Hoy estás muy hablador"
+        }
+      ]
+    },
+    {
+      "section": "5. Regional use: not a mistake",
+      "rows": [
+        {
+          "example": "Ya estamos en viernes",
+          "where": "Andean Spanish (NGLE §37.8d)"
+        },
+        {
+          "example": "Está viniendo (about one moment)",
+          "where": "common in Latin America (PCIC §12.1)"
+        },
+        {
+          "example": "Es por aquí",
+          "where": "colloquial (NGLE §37.8f)"
+        }
+      ]
+    }
+  ]
+}

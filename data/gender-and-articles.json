@@ -1,0 +1,91 @@
+{
+  "source": "Fluenvo (https://www.fluenvo.com)",
+  "license": "CC BY 4.0",
+  "credit": "Fluenvo (fluenvo.com)",
+  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "topic": "gender-and-articles",
+  "sections": [
+    {
+      "section": "3. Same word, different gender, different meaning",
+      "rows": [
+        {
+          "word": "capital",
+          "masculine": "money, assets",
+          "feminine": "capital city; capital letter"
+        },
+        {
+          "word": "orden",
+          "masculine": "order, sequence, tidiness",
+          "feminine": "command; religious order"
+        },
+        {
+          "word": "frente",
+          "masculine": "front (military, weather, political)",
+          "feminine": "forehead"
+        },
+        {
+          "word": "cometa",
+          "masculine": "comet",
+          "feminine": "kite"
+        },
+        {
+          "word": "cólera",
+          "masculine": "cholera",
+          "feminine": "anger"
+        },
+        {
+          "word": "cura",
+          "masculine": "priest",
+          "feminine": "cure"
+        },
+        {
+          "word": "pendiente",
+          "masculine": "earring",
+          "feminine": "slope"
+        },
+        {
+          "word": "coma",
+          "masculine": "coma",
+          "feminine": "comma"
+        }
+      ]
+    },
+    {
+      "section": "4. Both genders are correct",
+      "rows": [
+        {
+          "word": "mar",
+          "in_practice": "el mar everyday; la mar for sailors and poetry"
+        },
+        {
+          "word": "calor",
+          "in_practice": "el calor standard; la calor regional (Andalusia, parts of Latin America)"
+        },
+        {
+          "word": "arte",
+          "in_practice": "el arte in the singular, las artes in the plural"
+        },
+        {
+          "word": "azúcar",
+          "in_practice": "el azúcar and la azúcar both correct"
+        },
+        {
+          "word": "sartén",
+          "in_practice": "la sartén standard; el sartén common in Latin America and parts of Spain"
+        },
+        {
+          "word": "sauna",
+          "in_practice": "la sauna in Spain; el sauna also in Latin America"
+        },
+        {
+          "word": "lente",
+          "in_practice": "la lente more frequent; los / las lentes for glasses"
+        },
+        {
+          "word": "margen",
+          "in_practice": "el margen of a page; el / la margen of a river"
+        }
+      ]
+    }
+  ]
+}

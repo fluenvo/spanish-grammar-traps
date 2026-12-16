@@ -1,0 +1,69 @@
+{
+  "source": "Fluenvo (https://www.fluenvo.com)",
+  "license": "CC BY 4.0",
+  "credit": "Fluenvo (fluenvo.com)",
+  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "topic": "preterite-imperfect",
+  "sections": [
+    {
+      "section": "Preterite vs imperfect: verbs that change meaning",
+      "rows": [
+        {
+          "verb": "saber",
+          "imperfect": "sabía = knew",
+          "preterite": "supo = found out"
+        },
+        {
+          "verb": "conocer",
+          "imperfect": "conocía = knew (was acquainted with)",
+          "preterite": "conoció = met for the first time"
+        },
+        {
+          "verb": "querer",
+          "imperfect": "quería = wanted",
+          "preterite": "quiso = tried; no quiso = refused"
+        },
+        {
+          "verb": "poder",
+          "imperfect": "podía = was able to",
+          "preterite": "pudo = managed to; no pudo = tried and failed"
+        },
+        {
+          "verb": "tener",
+          "imperfect": "tenía = had",
+          "preterite": "tuvo = got, received; it happened that"
+        },
+        {
+          "verb": "haber",
+          "imperfect": "había = there was",
+          "preterite": "hubo = there was (an event took place)"
+        },
+        {
+          "verb": "deber",
+          "imperfect": "debía = was supposed to",
+          "preterite": "debió = must have"
+        }
+      ]
+    },
+    {
+      "section": "Preterite vs imperfect: verbs that change meaning",
+      "rows": [
+        {
+          "verb": "pensar",
+          "imperfect": "pensaba = was thinking, was planning to",
+          "preterite": "pensó = it occurred to him"
+        },
+        {
+          "verb": "costar",
+          "imperfect": "costaba = was hard (over time)",
+          "preterite": "costó = it took effort (that time)"
+        },
+        {
+          "verb": "creer",
+          "imperfect": "creía = believed",
+          "preterite": "creyó = came to believe, decided"
+        }
+      ]
+    }
+  ]
+}

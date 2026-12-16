@@ -1,0 +1,112 @@
+{
+  "source": "Fluenvo (https://www.fluenvo.com)",
+  "license": "CC BY 4.0",
+  "credit": "Fluenvo (fluenvo.com)",
+  "checked_against": "RAE (NGLE, DLE, DPD); levels: Instituto Cervantes PCIC",
+  "topic": "prepositions",
+  "sections": [
+    {
+      "section": "1. Personal a",
+      "rows": [
+        {
+          "note": "",
+          "example": "Conozco a Lucía. Paseo a Toby"
+        },
+        {
+          "note": "",
+          "example": "¿A quién buscas? No veo a nadie"
+        },
+        {
+          "note": "",
+          "example": "Llamé a mi abuela"
+        },
+        {
+          "note": "",
+          "example": "Felicitaron a la escuela"
+        },
+        {
+          "note": "",
+          "example": "Busco mis gafas"
+        },
+        {
+          "note": "",
+          "example": "Busco un profesor que hable ruso"
+        },
+        {
+          "note": "",
+          "example": "Hay dos personas en la sala"
+        },
+        {
+          "note": "depends on how close you feel",
+          "example": "Lleva (al) perro al veterinario"
+        },
+        {
+          "note": "",
+          "example": "Escucha (a) tu intuición"
+        }
+      ]
+    },
+    {
+      "section": "5. Verbs with their own preposition",
+      "rows": [
+        {
+          "preposition": "de",
+          "verbs": "depender, carecer, constar, arrepentirse, olvidarse, huir, escapar, acordarse, presumir, gozar, enorgullecerse, darse cuenta"
+        },
+        {
+          "preposition": "en",
+          "verbs": "consistir, radicar, confiar, creer, empeñarse, insistir, persistir, fijarse, tardar, consentir"
+        },
+        {
+          "preposition": "con",
+          "verbs": "casarse, convivir, entenderse, tropezar, contactar, cumplir, conformarse, soñar"
+        },
+        {
+          "preposition": "contra",
+          "verbs": "arremeter, conspirar"
+        },
+        {
+          "preposition": "a",
+          "verbs": "negarse, oponerse, resistirse, renunciar, acostumbrarse, adaptarse, atreverse, dedicarse, enseñar, contribuir, aspirar, oler, saber (= taste of), sonar"
+        },
+        {
+          "preposition": "por",
+          "verbs": "votar, decantarse, abogar, sacrificarse, disculparse, rezar, velar"
+        },
+        {
+          "preposition": "sobre",
+          "verbs": "reflexionar"
+        }
+      ]
+    },
+    {
+      "section": "6. One verb, several prepositions, different meanings",
+      "rows": [
+        {
+          "verb": "pensar",
+          "meanings": "pensar en = think about. pensar + infinitive = intend to. pensar que = believe. pensar de = have an opinion of (¿Qué piensas de él?). Never pensar de que."
+        },
+        {
+          "verb": "acabar",
+          "meanings": "acabar de + infinitive = have just done. acabar con = put an end to. acabar en = end in."
+        },
+        {
+          "verb": "contar",
+          "meanings": "contar con = rely on, have available. contar algo = tell, or count."
+        },
+        {
+          "verb": "quedar",
+          "meanings": "quedar en = agree on. quedar con = meet up with. quedarse con = keep. quedar por + infinitive = still to be done."
+        },
+        {
+          "verb": "tratar",
+          "meanings": "tratar de + infinitive = try to. tratar de / sobre = be about. tratarse de = be a matter of (always singular)."
+        },
+        {
+          "verb": "dar",
+          "meanings": "dar con = find, come across. dar a = face, look onto (la ventana da al mar)."
+        }
+      ]
+    }
+  ]
+}
