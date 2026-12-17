@@ -38,7 +38,7 @@ Source: NGLE §37.9m, meanings per DLE.
 
 Note on **verde**: for the colour itself both verbs are correct (NGLE §37.9f). The trap is only in the other meanings.
 
-**Typical mistake:** *La sopa es rica* when you mean the soup tastes good. Say *La sopa está rica*.
+**Typical mistake:** *Esta sopa es rica* about the soup you are eating right now. Say *Esta sopa está rica*.
 
 ## 2. Adjective with ser, participle with estar
 

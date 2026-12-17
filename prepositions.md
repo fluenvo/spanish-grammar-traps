@@ -15,7 +15,7 @@ When the direct object is a specific person, Spanish puts *a* in front of it. En
 | **no a:** things | Busco mis gafas | |
 | **no a:** any person of a kind, not a specific one | Busco un profesor que hable ruso | |
 | **no a:** existential haber | Hay dos personas en la sala | |
-| **both correct:** ordinary animals | Lleva (al) perro al veterinario | depends on how close you feel |
+| **both correct:** ordinary animals | Lleva el perro al veterinario / Lleva al perro al veterinario | depends on how close you feel |
 | **both correct:** personified things | Escucha (a) tu intuición | |
 
 **Typical mistake:** *Veo Juan* → *Veo a Juan*.
